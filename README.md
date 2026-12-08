@@ -9,4 +9,5 @@ List of languages I used to attempt AoC:
 | Year | Language |
 | ---- | -------- |
 | 2025 | OCaml    |
+| 2026 | Lean     |
 
